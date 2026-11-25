@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="24dp"
+    tools:context=".AboutActivity">
+
+    <ImageView
+        android:id="@+id/ivAboutLogo"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"
+        app:srcCompat="@drawable/splash" />
+
+    <TextView
+        android:id="@+id/tvAboutTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="אודות FoodBridge"
+        android:textColor="#2E7D32"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvAboutDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:gravity="center"
+        android:lineSpacingExtra="6dp"
+        android:text="אפליקציית FoodBridge נועדה לצמצם בזבוז מזון ולסייע לקהילה. המערכת מחברת בזמן אמת בין בתי עסק, מסעדות ומאפיות שיש ברשותם עודפי מזון טריים, לבין עמותות ומוסדות הזקוקים למזון זה."
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/tvDeveloperInfo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"
+        android:text="פותח על ידי: רותם | פרויקט גמר בהנדסת תוכנה"
+        android:textColor="#666666"
+        android:textSize="14sp"
+        android:textStyle="italic" />
+
+    <Button
+        android:id="@+id/btnBackFromAbout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="חזרה למסך הראשי" />
+
+</LinearLayout>
